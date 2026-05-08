@@ -1,4 +1,4 @@
-# Interview-Ready Port Scanner (Python)
+# Port Scanner V2
 
 This project scans TCP ports on a target host using concurrent workers and reports open ports with optional banner grabbing.
 
